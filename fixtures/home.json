@@ -1,0 +1,358 @@
+{
+  "name": "Demo home",
+  "entities": [
+    {
+      "entity_id": "light.living_room",
+      "state": "off",
+      "attributes": {
+        "friendly_name": "Living room lamp",
+        "supported_color_modes": [
+          "color_temp",
+          "xy"
+        ]
+      },
+      "area": "Living room"
+    },
+    {
+      "entity_id": "light.kitchen_ceiling",
+      "state": "on",
+      "attributes": {
+        "friendly_name": "Kitchen ceiling",
+        "brightness": 180,
+        "supported_color_modes": [
+          "brightness"
+        ]
+      },
+      "area": "Kitchen"
+    },
+    {
+      "entity_id": "light.hallway",
+      "state": "off",
+      "attributes": {
+        "friendly_name": "Hallway light",
+        "supported_color_modes": [
+          "brightness"
+        ]
+      },
+      "area": "Hallway"
+    },
+    {
+      "entity_id": "light.porch",
+      "state": "off",
+      "attributes": {
+        "friendly_name": "Porch light",
+        "supported_color_modes": [
+          "onoff"
+        ]
+      },
+      "area": "Outside"
+    },
+    {
+      "entity_id": "light.bedroom",
+      "state": "off",
+      "attributes": {
+        "friendly_name": "Bedroom lamp",
+        "supported_color_modes": [
+          "color_temp"
+        ]
+      },
+      "area": "Bedroom"
+    },
+    {
+      "entity_id": "switch.coffee_maker",
+      "state": "off",
+      "attributes": {
+        "friendly_name": "Coffee maker"
+      },
+      "area": "Kitchen"
+    },
+    {
+      "entity_id": "switch.garden_pump",
+      "state": "off",
+      "attributes": {
+        "friendly_name": "Garden pump"
+      },
+      "area": "Outside"
+    },
+    {
+      "entity_id": "binary_sensor.front_door",
+      "state": "off",
+      "attributes": {
+        "friendly_name": "Front door",
+        "device_class": "door"
+      },
+      "area": "Hallway"
+    },
+    {
+      "entity_id": "binary_sensor.hallway_motion",
+      "state": "off",
+      "attributes": {
+        "friendly_name": "Hallway motion",
+        "device_class": "motion"
+      },
+      "area": "Hallway"
+    },
+    {
+      "entity_id": "binary_sensor.garage_door",
+      "state": "off",
+      "attributes": {
+        "friendly_name": "Garage door",
+        "device_class": "garage_door"
+      },
+      "area": "Garage"
+    },
+    {
+      "entity_id": "sensor.living_room_temperature",
+      "state": "21.4",
+      "attributes": {
+        "friendly_name": "Living room temperature",
+        "unit_of_measurement": "\u00b0C",
+        "device_class": "temperature"
+      },
+      "area": "Living room"
+    },
+    {
+      "entity_id": "sensor.outdoor_temperature",
+      "state": "6.2",
+      "attributes": {
+        "friendly_name": "Outdoor temperature",
+        "unit_of_measurement": "\u00b0C",
+        "device_class": "temperature"
+      },
+      "area": "Outside"
+    },
+    {
+      "entity_id": "sensor.living_room_humidity",
+      "state": "48",
+      "attributes": {
+        "friendly_name": "Living room humidity",
+        "unit_of_measurement": "%",
+        "device_class": "humidity"
+      },
+      "area": "Living room"
+    },
+    {
+      "entity_id": "climate.thermostat",
+      "state": "heat",
+      "attributes": {
+        "friendly_name": "Thermostat",
+        "temperature": 20,
+        "current_temperature": 21.4,
+        "hvac_modes": [
+          "off",
+          "heat",
+          "cool",
+          "auto"
+        ]
+      },
+      "area": "Living room"
+    },
+    {
+      "entity_id": "lock.front_door",
+      "state": "locked",
+      "attributes": {
+        "friendly_name": "Front door lock"
+      },
+      "area": "Hallway"
+    },
+    {
+      "entity_id": "cover.garage_door",
+      "state": "closed",
+      "attributes": {
+        "friendly_name": "Garage door opener",
+        "device_class": "garage"
+      },
+      "area": "Garage"
+    },
+    {
+      "entity_id": "media_player.living_room_tv",
+      "state": "off",
+      "attributes": {
+        "friendly_name": "Living room TV"
+      },
+      "area": "Living room"
+    },
+    {
+      "entity_id": "person.alex",
+      "state": "home",
+      "attributes": {
+        "friendly_name": "Alex"
+      },
+      "area": null
+    },
+    {
+      "entity_id": "person.sam",
+      "state": "not_home",
+      "attributes": {
+        "friendly_name": "Sam"
+      },
+      "area": null
+    },
+    {
+      "entity_id": "sun.sun",
+      "state": "below_horizon",
+      "attributes": {
+        "friendly_name": "Sun"
+      },
+      "area": null
+    },
+    {
+      "entity_id": "input_boolean.vacation_mode",
+      "state": "off",
+      "attributes": {
+        "friendly_name": "Vacation mode"
+      },
+      "area": null
+    },
+    {
+      "entity_id": "automation.porch_light_at_sunset",
+      "state": "on",
+      "attributes": {
+        "friendly_name": "Porch light at sunset",
+        "id": "1700000000001"
+      },
+      "area": null
+    }
+  ],
+  "services": {
+    "homeassistant": {
+      "turn_on": {
+        "fields": []
+      },
+      "turn_off": {
+        "fields": []
+      },
+      "toggle": {
+        "fields": []
+      }
+    },
+    "light": {
+      "turn_on": {
+        "fields": [
+          "brightness_pct",
+          "color_temp_kelvin",
+          "transition"
+        ]
+      },
+      "turn_off": {
+        "fields": [
+          "transition"
+        ]
+      },
+      "toggle": {
+        "fields": []
+      }
+    },
+    "switch": {
+      "turn_on": {
+        "fields": []
+      },
+      "turn_off": {
+        "fields": []
+      },
+      "toggle": {
+        "fields": []
+      }
+    },
+    "climate": {
+      "set_temperature": {
+        "fields": [
+          "temperature",
+          "hvac_mode"
+        ]
+      },
+      "set_hvac_mode": {
+        "fields": [
+          "hvac_mode"
+        ]
+      },
+      "turn_off": {
+        "fields": []
+      }
+    },
+    "lock": {
+      "lock": {
+        "fields": []
+      },
+      "unlock": {
+        "fields": [
+          "code"
+        ]
+      }
+    },
+    "cover": {
+      "open_cover": {
+        "fields": []
+      },
+      "close_cover": {
+        "fields": []
+      }
+    },
+    "media_player": {
+      "turn_on": {
+        "fields": []
+      },
+      "turn_off": {
+        "fields": []
+      },
+      "volume_set": {
+        "fields": [
+          "volume_level"
+        ]
+      }
+    },
+    "input_boolean": {
+      "turn_on": {
+        "fields": []
+      },
+      "turn_off": {
+        "fields": []
+      }
+    },
+    "notify": {
+      "mobile_app_alex_phone": {
+        "fields": [
+          "message",
+          "title"
+        ]
+      },
+      "notify": {
+        "fields": [
+          "message",
+          "title"
+        ]
+      }
+    },
+    "scene": {
+      "turn_on": {
+        "fields": []
+      }
+    }
+  },
+  "automations": [
+    {
+      "id": "1700000000001",
+      "alias": "Porch light at sunset",
+      "description": "",
+      "mode": "single",
+      "triggers": [
+        {
+          "trigger": "sun",
+          "event": "sunset",
+          "offset": "00:00:00"
+        }
+      ],
+      "conditions": [],
+      "actions": [
+        {
+          "action": "light.turn_on",
+          "target": {
+            "entity_id": [
+              "light.porch"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
